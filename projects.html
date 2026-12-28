@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusMap | Projects</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">CampusMap<span>.</span></a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a class="active" href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <a href="contact.html" class="nav-button">Meet Developer</a>
+</header>
+
+<main>
+    <section class="page-banner">
+        <span class="eyebrow">EXPLORE YOUR UNIVERSITY</span>
+        <h1>Campus <span>Locations.</span></h1>
+        <p>Discover important buildings and facilities around Shu-Te University.</p>
+    </section>
+
+    <section class="section">
+        <div class="project-intro">
+            <div>
+                <span class="eyebrow">LOCATION DIRECTORY</span>
+                <h2>Find Your Destination</h2>
+                <p>Search for a location or select a category below.</p>
+            </div>
+
+            <div class="search-box">
+                <span>🔎</span>
+                <input type="text" id="searchInput"
+                       placeholder="Search campus locations...">
+            </div>
+        </div>
+
+        <div class="category-buttons">
+            <button class="filter-btn active" data-filter="all">All Locations</button>
+            <button class="filter-btn" data-filter="study">Study</button>
+            <button class="filter-btn" data-filter="student">Student Facilities</button>
+            <button class="filter-btn" data-filter="other">Other Facilities</button>
+        </div>
+
+        <div class="location-grid" id="locationGrid">
+
+            <article class="location-card" data-category="other">
+                <img src="images/administration.jpg" alt="Administration Building">
+                <div class="location-content">
+                    <span class="location-tag">UNIVERSITY OFFICE</span>
+                    <h3>Administration Building</h3>
+                    <p>A university building associated with administrative services and campus management.</p>
+                </div>
+            </article>
+
+            <article class="location-card" data-category="student">
+                <img src="images/cafeteria.jpg" alt="Cafeteria">
+                <div class="location-content">
+                    <span class="location-tag">STUDENT FACILITY</span>
+                    <h3>Cafeteria</h3>
+                    <p>A campus dining area where students can find food and enjoy their meals.</p>
+                </div>
+            </article>
+
+            <article class="location-card" data-category="study">
+                <img src="images/design.jpg" alt="Design Building">
+                <div class="location-content">
+                    <span class="location-tag">ACADEMIC BUILDING</span>
+                    <h3>Design Building</h3>
+                    <p>A featured campus building associated with design-related academic activities.</p>
+                </div>
+            </article>
+
+            <article class="location-card" data-category="student">
+                <img src="images/gymnasium.jpg" alt="Gymnasium">
+                <div class="location-content">
+                    <span class="location-tag">SPORTS FACILITY</span>
+                    <h3>Gymnasium</h3>
+                    <p>A sports and activity facility included in the campus location guide.</p>
+                </div>
+            </article>
+
+            <article class="location-card" data-category="study">
+                <img src="images/library.jpg" alt="Library">
+                <div class="location-content">
+                    <span class="location-tag">LEARNING SPACE</span>
+                    <h3>Library</h3>
+                    <p>A learning space where students can read, study, and explore resources.</p>
+                </div>
+            </article>
+
+            <article class="location-card" data-category="other">
+                <img src="images/parkingarea.jpg" alt="Parking Area">
+                <div class="location-content">
+                    <span class="location-tag">CAMPUS FACILITY</span>
+                    <h3>Parking Area</h3>
+                    <p>A designated campus area for vehicle parking.</p>
+                </div>
+            </article>
+
+        </div>
+
+        <p id="noResults" hidden>No matching locations found. Please try another search.</p>
+    </section>
+
+    <section class="announcement-section">
+        <div>
+            <span class="eyebrow">EXPLORE MORE</span>
+            <h2>Want to Know About the Project?</h2>
+            <p>Learn more about the purpose and features of CampusMap.</p>
+        </div>
+        <a href="about.html" class="primary-btn">About CampusMap →</a>
+    </section>
+</main>
+
+<footer>
+    © 2026 CampusMap | Shu-Te University
+</footer>
+
+</body>
+</html>
